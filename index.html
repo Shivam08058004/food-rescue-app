@@ -1,0 +1,407 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FoodRescue - Fighting Food Waste, Feeding Hope</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="nav-brand">
+                <h2>🍽️ FoodRescue</h2>
+            </div>
+            <div class="nav-links">
+                <a href="#" onclick="window.showPage('home')">Home</a>
+                <a href="#" onclick="window.showPage('donate')">Report Food</a>
+                <a href="#" onclick="window.showPage('about')">About</a>
+                <a href="#" onclick="window.showPage('contact')">Contact</a>
+                <a href="#" onclick="window.showPage('admin')">Admin</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Homepage -->
+    <div id="home" class="page active">
+        <!-- Hero Section -->
+        <section class="hero">
+            <div class="container">
+                <div class="hero-content">
+                    <h1>Fighting Food Waste,<br>Feeding Hope</h1>
+                    <p class="hero-subtitle">Every year, 1.05 billion tons of food goes to waste while 783 million people go hungry. Together, we can change this.</p>
+                    <div class="hero-actions">
+                        <button class="btn btn--primary btn--lg" onclick="window.showPage('donate')">Report Surplus Food</button>
+                        <button class="btn btn--outline btn--lg" onclick="window.showPage('about')">Learn More</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Statistics Section -->
+        <section class="stats">
+            <div class="container">
+                <div class="stats-grid">
+                    <div class="stat-card">
+                        <h3>1.05B tons</h3>
+                        <p>Food wasted globally each year</p>
+                    </div>
+                    <div class="stat-card">
+                        <h3>8-10%</h3>
+                        <p>Of greenhouse gas emissions from food waste</p>
+                    </div>
+                    <div class="stat-card">
+                        <h3>783M people</h3>
+                        <p>Face hunger worldwide</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- How It Works -->
+        <section class="how-it-works">
+            <div class="container">
+                <h2>How It Works</h2>
+                <div class="steps-grid">
+                    <div class="step-card">
+                        <div class="step-number">1</div>
+                        <h3>Report Surplus</h3>
+                        <p>Tell us about leftover food from your event through our simple form</p>
+                    </div>
+                    <div class="step-card">
+                        <div class="step-number">2</div>
+                        <h3>We Coordinate</h3>
+                        <p>Our team contacts you to arrange pickup details and timing</p>
+                    </div>
+                    <div class="step-card">
+                        <div class="step-number">3</div>
+                        <h3>Food Rescued</h3>
+                        <p>We collect the food and distribute it to those who need it most</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Mission Statement -->
+        <section class="mission">
+            <div class="container">
+                <div class="mission-content">
+                    <h2>Our Mission</h2>
+                    <p>We bridge the gap between food surplus and food insecurity. By rescuing perfectly good food that would otherwise go to waste, we're fighting hunger while protecting our environment. Every meal saved is a step toward a more sustainable and equitable future.</p>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <!-- Food Donation Form -->
+    <div id="donate" class="page">
+        <section class="form-section">
+            <div class="container">
+                <h1>Report Surplus Food</h1>
+                <p class="form-intro">Help us rescue food from your event and make a difference in your community.</p>
+                
+                <form id="donationForm" class="donation-form">
+                    <div class="form-grid">
+                        <div class="form-group">
+                            <label class="form-label" for="eventName">Event Name/Type *</label>
+                            <select id="eventName" name="eventName" class="form-control" required>
+                                <option value="">Select event type</option>
+                                <option value="Wedding">Wedding</option>
+                                <option value="Corporate Event">Corporate Event</option>
+                                <option value="Party">Party</option>
+                                <option value="Conference">Conference</option>
+                                <option value="Birthday Celebration">Birthday Celebration</option>
+                                <option value="Religious Gathering">Religious Gathering</option>
+                                <option value="Community Event">Community Event</option>
+                                <option value="Other">Other</option>
+                            </select>
+                        </div>
+
+                        <div class="form-group">
+                            <label class="form-label" for="contactName">Contact Person Name *</label>
+                            <input type="text" id="contactName" name="contactName" class="form-control" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label class="form-label" for="phone">Phone Number *</label>
+                            <input type="tel" id="phone" name="phone" class="form-control" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label class="form-label" for="email">Email Address *</label>
+                            <input type="email" id="email" name="email" class="form-control" required>
+                        </div>
+
+                        <div class="form-group full-width">
+                            <label class="form-label" for="location">Event Location (Full Address) *</label>
+                            <textarea id="location" name="location" class="form-control" rows="3" required placeholder="Include street address, city, and postal code"></textarea>
+                        </div>
+
+                        <div class="form-group">
+                            <label class="form-label" for="eventDate">Event Date *</label>
+                            <input type="date" id="eventDate" name="eventDate" class="form-control" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label class="form-label" for="eventTime">Event Start Time *</label>
+                            <input type="time" id="eventTime" name="eventTime" class="form-control" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label class="form-label" for="endTime">Estimated End Time *</label>
+                            <input type="time" id="endTime" name="endTime" class="form-control" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label class="form-label" for="pickupTime">Pickup Time Preference *</label>
+                            <select id="pickupTime" name="pickupTime" class="form-control" required>
+                                <option value="">Select pickup preference</option>
+                                <option value="Within 2 hours">Within 2 hours</option>
+                                <option value="Within 4 hours">Within 4 hours</option>
+                                <option value="Same day evening">Same day evening</option>
+                                <option value="Next day morning">Next day morning</option>
+                            </select>
+                        </div>
+
+                        <div class="form-group">
+                            <label class="form-label" for="foodType">Type of Food Available *</label>
+                            <select id="foodType" name="foodType" class="form-control" required>
+                                <option value="">Select food type</option>
+                                <option value="Cooked Meals">Cooked Meals</option>
+                                <option value="Bakery Items">Bakery Items</option>
+                                <option value="Fruits & Vegetables">Fruits & Vegetables</option>
+                                <option value="Packaged Food">Packaged Food</option>
+                                <option value="Dairy Products">Dairy Products</option>
+                                <option value="Beverages">Beverages</option>
+                                <option value="Mixed Items">Mixed Items</option>
+                            </select>
+                        </div>
+
+                        <div class="form-group">
+                            <label class="form-label" for="quantity">Estimated Quantity *</label>
+                            <select id="quantity" name="quantity" class="form-control" required>
+                                <option value="">Select estimated quantity</option>
+                                <option value="10-25 people">10-25 people</option>
+                                <option value="25-50 people">25-50 people</option>
+                                <option value="50-100 people">50-100 people</option>
+                                <option value="100-200 people">100-200 people</option>
+                                <option value="200+ people">200+ people</option>
+                            </select>
+                        </div>
+
+                        <div class="form-group full-width">
+                            <label class="form-label" for="notes">Special Notes/Description</label>
+                            <textarea id="notes" name="notes" class="form-control" rows="4" placeholder="Any additional information about the food, dietary restrictions, storage conditions, etc."></textarea>
+                        </div>
+                    </div>
+
+                    <div class="form-actions">
+                        <button type="submit" class="btn btn--primary btn--lg btn--full-width">Submit Food Report</button>
+                    </div>
+                </form>
+
+                <!-- Success Message -->
+                <div id="successMessage" class="success-message hidden">
+                    <div class="success-content">
+                        <h2>✅ Thank You!</h2>
+                        <p>Your food donation report has been submitted successfully. Our team will contact you within the next few hours to arrange pickup.</p>
+                        <button class="btn btn--primary" onclick="resetForm()">Submit Another Report</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <!-- Admin Dashboard -->
+    <div id="admin" class="page">
+        <!-- Login Section -->
+        <div id="adminLogin" class="admin-login">
+            <div class="container">
+                <div class="login-card">
+                    <h2>Admin Login</h2>
+                    <form id="loginForm">
+                        <div class="form-group">
+                            <label class="form-label" for="adminPassword">Password</label>
+                            <input type="password" id="adminPassword" class="form-control" required>
+                        </div>
+                        <button type="submit" class="btn btn--primary btn--full-width">Login</button>
+                    </form>
+                    <div id="loginError" class="error-message hidden">Incorrect password</div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Dashboard -->
+        <div id="adminDashboard" class="admin-dashboard hidden">
+            <div class="container">
+                <div class="dashboard-header">
+                    <h1>Food Rescue Dashboard</h1>
+                    <div class="dashboard-actions">
+                        <button class="btn btn--primary" onclick="exportData()">Export Data</button>
+                        <input type="file" id="importFile" accept=".json" style="display: none;" onchange="importData(event)">
+                        <button class="btn btn--primary" onclick="document.getElementById('importFile').click()">Import Data</button>
+                        <button class="btn btn--outline" onclick="logout()">Logout</button>
+                    </div>
+                </div>
+
+                <!-- Filters -->
+                <div class="dashboard-filters">
+                    <div class="filter-group">
+                        <input type="text" id="searchInput" placeholder="Search submissions..." class="form-control">
+                    </div>
+                    <div class="filter-group">
+                        <select id="statusFilter" class="form-control">
+                            <option value="">All Statuses</option>
+                            <option value="Pending">Pending</option>
+                            <option value="Contacted">Contacted</option>
+                            <option value="Scheduled">Scheduled</option>
+                            <option value="Completed">Completed</option>
+                            <option value="Cancelled">Cancelled</option>
+                        </select>
+                    </div>
+                </div>
+
+                <!-- Submissions Table -->
+                <div class="submissions-container">
+                    <div id="submissionsTable" class="submissions-table">
+                        <div class="table-header">
+                            <div class="table-row">
+                                <div class="table-cell">Date</div>
+                                <div class="table-cell">Contact</div>
+                                <div class="table-cell">Event</div>
+                                <div class="table-cell">Food Type</div>
+                                <div class="table-cell">Quantity</div>
+                                <div class="table-cell">Status</div>
+                                <div class="table-cell">Actions</div>
+                            </div>
+                        </div>
+                        <div id="submissionsBody" class="table-body">
+                            <!-- Submissions will be populated by JavaScript -->
+                        </div>
+                    </div>
+                    <div id="noSubmissions" class="no-submissions">
+                        <p>No food submissions found.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- About Page -->
+    <div id="about" class="page">
+        <section class="about-section">
+            <div class="container">
+                <h1>About FoodRescue</h1>
+                
+                <div class="about-content">
+                    <div class="about-block">
+                        <h2>The Food Waste Problem</h2>
+                        <p>Food waste is one of the most pressing environmental and social issues of our time. Globally, approximately 1.05 billion tons of food is wasted each year, contributing to 8-10% of global greenhouse gas emissions. Meanwhile, 783 million people face hunger worldwide.</p>
+                    </div>
+
+                    <div class="about-block">
+                        <h2>Our Mission</h2>
+                        <p>FoodRescue exists to bridge the gap between food surplus and food insecurity. We work with event organizers, restaurants, and communities to rescue perfectly good food that would otherwise go to waste, redirecting it to those who need it most.</p>
+                    </div>
+
+                    <div class="about-block">
+                        <h2>Our Vision</h2>
+                        <p>We envision a world where no edible food goes to waste while people go hungry. Through technology, community partnerships, and dedicated volunteers, we're building a more sustainable and equitable food system.</p>
+                    </div>
+
+                    <div class="about-block">
+                        <h2>How We Make Impact</h2>
+                        <div class="impact-grid">
+                            <div class="impact-item">
+                                <h3>Environmental</h3>
+                                <p>Reduce methane emissions from landfills and conserve resources used in food production</p>
+                            </div>
+                            <div class="impact-item">
+                                <h3>Social</h3>
+                                <p>Provide nutritious meals to food-insecure individuals and families in our community</p>
+                            </div>
+                            <div class="impact-item">
+                                <h3>Economic</h3>
+                                <p>Help event organizers reduce waste disposal costs while supporting local food security</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="about-block">
+                        <h2>Get Involved</h2>
+                        <p>There are many ways to support our mission:</p>
+                        <ul>
+                            <li>Report surplus food from your events</li>
+                            <li>Volunteer for food collection and distribution</li>
+                            <li>Spread awareness about food waste in your community</li>
+                            <li>Partner with us as a business or organization</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <!-- Contact Page -->
+    <div id="contact" class="page">
+        <section class="contact-section">
+            <div class="container">
+                <h1>Contact Us</h1>
+                
+                <div class="contact-content">
+                    <div class="contact-info">
+                        <div class="contact-block">
+                            <h2>Emergency Food Rescue</h2>
+                            <p>For urgent food rescue needs:</p>
+                            <p class="contact-detail">📞 <strong>(555) 123-FOOD</strong></p>
+                            <p class="contact-detail">📧 <strong>emergency@foodrescue.org</strong></p>
+                        </div>
+
+                        <div class="contact-block">
+                            <h2>General Inquiries</h2>
+                            <p>For questions and information:</p>
+                            <p class="contact-detail">📧 <strong>info@foodrescue.org</strong></p>
+                            <p class="contact-detail">📞 <strong>(555) 123-INFO</strong></p>
+                        </div>
+
+                        <div class="contact-block">
+                            <h2>Service Coverage Area</h2>
+                            <p>We currently serve:</p>
+                            <ul>
+                                <li>Downtown Metro Area</li>
+                                <li>Suburban Communities within 25 miles</li>
+                                <li>Special arrangements for larger events</li>
+                            </ul>
+                        </div>
+
+                        <div class="contact-block">
+                            <h2>Follow Us</h2>
+                            <p>Stay connected and spread the word:</p>
+                            <div class="social-links">
+                                <a href="#" target="_blank">Facebook</a>
+                                <a href="#" target="_blank">Twitter</a>
+                                <a href="#" target="_blank">Instagram</a>
+                                <a href="#" target="_blank">LinkedIn</a>
+                            </div>
+                        </div>
+
+                        <div class="contact-block">
+                            <h2>Office Hours</h2>
+                            <p>Food rescue coordination:</p>
+                            <ul>
+                                <li>Monday - Friday: 8:00 AM - 8:00 PM</li>
+                                <li>Saturday - Sunday: 9:00 AM - 6:00 PM</li>
+                                <li>Emergency pickup: 24/7 on-call</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@3/dist/email.min.js"></script>
+    <script src="app.js"></script>
+</body>
+</html>
