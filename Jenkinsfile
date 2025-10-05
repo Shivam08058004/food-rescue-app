@@ -2,8 +2,8 @@ pipeline {
     agent any
     
     environment {
-        AWS_REGION = 'us-east-1'
-        AWS_ACCOUNT_ID = '<YOUR_AWS_ACCOUNT_ID>'
+        AWS_REGION = 'eu-north-1'
+        AWS_ACCOUNT_ID = '768227742302'
         ECR_REGISTRY = "${AWS_ACCOUNT_ID}.dkr.ecr.${AWS_REGION}.amazonaws.com"
         ECR_REPOSITORY = 'foodrescue-app'
         IMAGE_TAG = "${env.BUILD_NUMBER}"

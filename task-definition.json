@@ -4,11 +4,11 @@
   "requiresCompatibilities": ["FARGATE"],
   "cpu": "256",
   "memory": "512",
-  "executionRoleArn": "arn:aws:iam::<YOUR_AWS_ACCOUNT_ID>:role/ecsTaskExecutionRole",
+  "executionRoleArn": "arn:aws:iam::768227742302:role/ecsTaskExecutionRole",
   "containerDefinitions": [
     {
       "name": "foodrescue-container",
-      "image": "<YOUR_AWS_ACCOUNT_ID>.dkr.ecr.us-east-1.amazonaws.com/foodrescue-app:latest",
+      "image": "768227742302.dkr.ecr.eu-north-1.amazonaws.com/foodrescue-app:latest",
       "portMappings": [
         {
           "containerPort": 80,
@@ -20,7 +20,7 @@
         "logDriver": "awslogs",
         "options": {
           "awslogs-group": "/ecs/foodrescue-app",
-          "awslogs-region": "us-east-1",
+          "awslogs-region": "eu-north-1",
           "awslogs-stream-prefix": "ecs"
         }
       },
